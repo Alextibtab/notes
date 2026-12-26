@@ -26,6 +26,6 @@ Testing 123
 ***
 ### Tasks
 - [ ] Japanese Study
-    - [ ] WaniKani
-    - [ ] Bunpro
+    - [x] WaniKani
+    - [x] Bunpro
     - [ ] Duolingo
