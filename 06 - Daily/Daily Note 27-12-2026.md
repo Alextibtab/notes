@@ -23,7 +23,7 @@ cssclasses:
 
 ***
 ### Tasks
-- [ ] Japanese Study
+- [x] Japanese Study
     - [x] WaniKani
-    - [ ] Bunpro
+    - [x] Bunpro
     - [ ] Duolingo
