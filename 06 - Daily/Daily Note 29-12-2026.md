@@ -26,5 +26,5 @@ cssclasses:
 - [ ] Japanese Study
     - [ ] WaniKani
     - [ ] Bunpro
-    - [x] Duolingo
+    - [ ] Duolingo
 - [ ] [[Piano Practice]]
